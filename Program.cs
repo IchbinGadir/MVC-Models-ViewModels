@@ -1,0 +1,28 @@
+namespace Task_12._12._25
+{
+    public class Program
+    {
+        public static void Main(string[] args)
+        {
+            var builder = WebApplication.CreateBuilder(args);
+            builder.Services.AddControllersWithViews();
+
+
+
+
+
+            var app = builder.Build();
+
+
+            app.MapControllerRoute(
+                      name: "default",
+                      pattern: "{controller=Home}/{action=Index}/{id?}"
+                    );
+
+            app.MapDefaultControllerRoute();
+   
+
+            app.Run();
+        }
+    }
+}

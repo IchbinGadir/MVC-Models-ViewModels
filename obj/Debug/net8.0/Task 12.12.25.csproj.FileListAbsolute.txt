@@ -1,0 +1,30 @@
+C:\Users\user\Desktop\APA201\Task 12.12.25\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\user\Desktop\APA201\Task 12.12.25\bin\Debug\net8.0\appsettings.json
+C:\Users\user\Desktop\APA201\Task 12.12.25\bin\Debug\net8.0\Task 12.12.25.staticwebassets.endpoints.json
+C:\Users\user\Desktop\APA201\Task 12.12.25\bin\Debug\net8.0\Task 12.12.25.exe
+C:\Users\user\Desktop\APA201\Task 12.12.25\bin\Debug\net8.0\Task 12.12.25.deps.json
+C:\Users\user\Desktop\APA201\Task 12.12.25\bin\Debug\net8.0\Task 12.12.25.runtimeconfig.json
+C:\Users\user\Desktop\APA201\Task 12.12.25\bin\Debug\net8.0\Task 12.12.25.dll
+C:\Users\user\Desktop\APA201\Task 12.12.25\bin\Debug\net8.0\Task 12.12.25.pdb
+C:\Users\user\Desktop\APA201\Task 12.12.25\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\user\Desktop\APA201\Task 12.12.25\obj\Debug\net8.0\Task 12.12.25.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\APA201\Task 12.12.25\obj\Debug\net8.0\Task 12.12.25.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\APA201\Task 12.12.25\obj\Debug\net8.0\Task 12.12.25.AssemblyInfo.cs
+C:\Users\user\Desktop\APA201\Task 12.12.25\obj\Debug\net8.0\Task 12.12.25.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\APA201\Task 12.12.25\obj\Debug\net8.0\Task 12.12.25.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\user\Desktop\APA201\Task 12.12.25\obj\Debug\net8.0\Task 12.12.25.RazorAssemblyInfo.cache
+C:\Users\user\Desktop\APA201\Task 12.12.25\obj\Debug\net8.0\Task 12.12.25.RazorAssemblyInfo.cs
+C:\Users\user\Desktop\APA201\Task 12.12.25\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\user\Desktop\APA201\Task 12.12.25\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\user\Desktop\APA201\Task 12.12.25\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\user\Desktop\APA201\Task 12.12.25\obj\Debug\net8.0\scopedcss\bundle\Task 12.12.25.styles.css
+C:\Users\user\Desktop\APA201\Task 12.12.25\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\user\Desktop\APA201\Task 12.12.25\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\user\Desktop\APA201\Task 12.12.25\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\user\Desktop\APA201\Task 12.12.25\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\user\Desktop\APA201\Task 12.12.25\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\user\Desktop\APA201\Task 12.12.25\obj\Debug\net8.0\Task 12.12.25.dll
+C:\Users\user\Desktop\APA201\Task 12.12.25\obj\Debug\net8.0\refint\Task 12.12.25.dll
+C:\Users\user\Desktop\APA201\Task 12.12.25\obj\Debug\net8.0\Task 12.12.25.pdb
+C:\Users\user\Desktop\APA201\Task 12.12.25\obj\Debug\net8.0\Task 12.12.25.genruntimeconfig.cache
+C:\Users\user\Desktop\APA201\Task 12.12.25\obj\Debug\net8.0\ref\Task 12.12.25.dll
